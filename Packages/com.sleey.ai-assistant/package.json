@@ -1,0 +1,25 @@
+{
+  "name": "com.sleey.ai-assistant",
+  "version": "0.1.0",
+  "displayName": "Sleey AI Assistant",
+  "description": "A Unity 6 package scaffold for an in-editor AI assistant with provider abstraction, API-key based access, and a polished workflow-oriented UI.",
+  "unity": "6000.0",
+  "author": {
+    "name": "OpenAI Codex",
+    "url": "https://openai.com"
+  },
+  "keywords": [
+    "unity",
+    "ai",
+    "editor",
+    "assistant",
+    "tooling"
+  ],
+  "samples": [
+    {
+      "displayName": "Quick Start",
+      "description": "Sample bootstrap asset for the Sleey AI Assistant package.",
+      "path": "Samples~/QuickStart"
+    }
+  ]
+}
