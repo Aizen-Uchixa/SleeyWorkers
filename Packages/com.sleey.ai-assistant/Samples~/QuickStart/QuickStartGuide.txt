@@ -1,0 +1,8 @@
+Sleey AI Assistant Quick Start
+==============================
+
+1. Open Unity 6.
+2. Add this package to your project.
+3. Open Window > Sleey > AI Assistant.
+4. Start with Mock Provider to test the workflow.
+5. Replace the scaffold provider with your production API integration.
